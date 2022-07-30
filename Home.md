@@ -1,8 +1,7 @@
 # Welcome to the oneTouchCozyMood wiki!
 On the right-hand side, you will find different pages in which there are working, links, commands, videos, and instructions which helped us to build the project!
 
-<div align="center">
-![](https://github.com/Nishant-web/oneTouchCozyMood/blob/main/Logos/IMG_0050.jpg)
+
 
 
 # What is oneTouchCozyMood?
