@@ -1,4 +1,6 @@
 # Welcome to the oneTouchCozyMood wiki!
+<div align="center">
+
 On the right-hand side, you will find different pages in which there are working, links, commands, videos, and instructions which helped us to build the project!
 
 <div align="center">
